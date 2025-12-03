@@ -1,0 +1,119 @@
+# GitLab CI/CD Pipeline for Behaviour Lab
+
+stages:
+  - sync
+  - test
+  - deploy
+
+# Sync from GitHub (if GitHub is primary)
+sync-from-github:
+  stage: sync
+  image: alpine/git:latest
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule"  # Run on schedule
+    - if: $CI_PIPELINE_SOURCE == "web"       # Manual trigger
+  script:
+    - git config --global user.name "GitLab CI"
+    - git config --global user.email "ci@gitlab.com"
+    - git remote add github https://${GITHUB_TOKEN}@github.com/${GITHUB_REPO}.git || true
+    - git fetch github main
+    - git checkout main
+    - git merge github/main --ff-only || echo "Manual merge may be needed"
+    - git push origin main
+  only:
+    - schedules
+    - web
+
+# Validate ethical warnings present
+check-ethical-warnings:
+  stage: test
+  image: alpine:latest
+  script:
+    - |
+      echo "Checking for ethical warnings..."
+      for file in research/*.md docs/*.md; do
+        if [ -f "$file" ]; then
+          if ! grep -q "ETHICAL USE ONLY" "$file"; then
+            echo "ERROR: Missing ethical warning in $file"
+            exit 1
+          fi
+        fi
+      done
+      echo "✓ All documents have ethical warnings"
+
+# Validate LICENSE.md present and correct
+check-license:
+  stage: test
+  image: alpine:latest
+  script:
+    - |
+      echo "Checking LICENSE.md..."
+      if [ ! -f "LICENSE.md" ]; then
+        echo "ERROR: LICENSE.md missing"
+        exit 1
+      fi
+      if ! grep -q "CC BY-NC-SA 4.0" LICENSE.md; then
+        echo "ERROR: License appears incorrect"
+        exit 1
+      fi
+      if ! grep -q "Ethical Use Requirements" LICENSE.md; then
+        echo "ERROR: Ethical requirements missing from license"
+        exit 1
+      fi
+      echo "✓ LICENSE.md is present and correct"
+
+# Check for sensitive data
+scan-for-secrets:
+  stage: test
+  image: python:3.11-slim
+  before_script:
+    - pip install detect-secrets
+  script:
+    - |
+      echo "Scanning for potential secrets..."
+      detect-secrets scan --baseline .secrets.baseline || true
+      echo "✓ Secret scan complete"
+  allow_failure: true  # Don't fail build, just warn
+
+# Run Python tests if present
+test-python:
+  stage: test
+  image: python:3.11-slim
+  before_script:
+    - pip install numpy scipy networkx matplotlib pandas pytest
+  script:
+    - |
+      if [ -f "src/priming_analyzer.py" ]; then
+        echo "Running Python tests..."
+        python src/priming_analyzer.py
+        echo "✓ Python code runs successfully"
+      fi
+  allow_failure: false
+
+# Deploy GitLab Pages (optional)
+pages:
+  stage: deploy
+  image: alpine:latest
+  script:
+    - mkdir -p public
+    - cp README.md public/index.md
+    - echo "GitLab Pages deployment (optional)"
+  artifacts:
+    paths:
+      - public
+  only:
+    - main
+  when: manual  # Manual deployment only
+
+# Platform-specific README update
+update-gitlab-readme:
+  stage: deploy
+  image: alpine:latest
+  script:
+    - |
+      echo "Updating README for GitLab platform..."
+      # Add GitLab-specific badges or notes if needed
+      # This runs after sync to add platform-specific content
+  only:
+    - main
+  when: manual
