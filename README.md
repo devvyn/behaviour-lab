@@ -73,7 +73,8 @@ behaviour-lab/
 ├── research/
 │   ├── priming-foundation.md          # Priming: theory, mechanisms, evidence
 │   ├── nudging-techniques-catalog.md  # Complete nudging techniques library
-│   └── human-vs-agent-priming.md      # Critical comparison + integration
+│   ├── human-vs-agent-priming.md      # Critical comparison + integration
+│   └── narrative-priming-identity.md  # AI narratives & identity (philosophical foundations)
 ├── src/
 │   └── priming_analyzer.py            # Core analysis tool (Python)
 ├── experiments/                        # Experimental designs (TBD)

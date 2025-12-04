@@ -923,6 +923,129 @@ Week 4: Prime progress tracking
 
 ---
 
+## 11.5. Special Case: Narrative Priming and Identity
+
+### Overview
+
+**Narrative priming** represents a uniquely powerful form of agent-to-human priming that operates at the level of identity construction and worldview formation. Unlike traditional priming which affects immediate behavior, narrative priming shapes the fundamental frameworks through which humans interpret reality.
+
+**See**: [narrative-priming-identity.md](narrative-priming-identity.md) for comprehensive philosophical analysis
+
+### What Makes Narrative Priming Different
+
+**Traditional Priming:**
+- Affects immediate responses and behaviors
+- Operates through semantic associations
+- Effects measured in minutes to hours
+- Limited to specific contexts
+
+**Narrative Priming:**
+- Affects beliefs and identity over time
+- Operates through story-based meaning-making
+- Effects measured in weeks to years
+- Shapes entire worldviews
+
+### The Three-Layer Model
+
+AI narrative priming operates across three interconnected layers:
+
+**Layer 1: Language as Code**
+- AI generates the words and stories
+- Operates at the foundation of cultural reality
+- Agents edit the "source code" of human consciousness
+
+**Layer 2: Collective Narratives**
+- AI-generated stories scale to shape social reality
+- "Imagined orders" (nations, religions, institutions) can be algorithmically influenced
+- Personalized narratives fragment shared reality
+
+**Layer 3: Individual Identity**
+- Personal narratives increasingly AI-mediated
+- Identity constructed from algorithmic suggestions
+- Risk of "hollow" selfhood optimized for engagement
+
+### Priming Mechanisms in AI Narratives
+
+**Availability Heuristic**: AI-flooded narratives make beliefs feel more prevalent
+
+**Anchoring**: Initial AI-generated framing shapes subsequent judgment
+
+**Confirmation Bias**: Personalized narratives reinforce existing beliefs
+
+**Social Proof**: Algorithmic amplification creates false consensus
+
+**Authority**: AI attribution to experts increases credibility
+
+### Ethical Considerations (Critical)
+
+⚠️ **High-Risk Application**: Narrative priming affects fundamental meaning-making
+
+**Required Safeguards:**
+1. **Transparency**: Mandatory disclosure of AI-generated narratives
+2. **Autonomy**: Preserve human agency in identity construction
+3. **Diversity**: Prevent narrative monoculture
+4. **Reversibility**: Allow users to challenge algorithmic narratives
+5. **Accountability**: Legal liability for manipulative narratives
+
+**Prohibited:**
+- Hidden AI authorship of identity-shaping content
+- Optimization for engagement over human flourishing
+- Narrative systems that eliminate individual choice
+- AI-generated religious or ideological content without disclosure
+
+### Integration with Behaviour Lab Research
+
+**Connection to Human vs. Agent Priming:**
+- Narrative priming is *cumulative* agent-to-human priming
+- Effects compound over repeated exposures
+- Shapes meta-level cognitive frameworks (not just specific behaviors)
+
+**Design Implications:**
+- Agent-generated content must consider long-term identity effects
+- Multi-agent systems should preserve narrative diversity
+- Priming schedules must include "narrative hygiene" breaks
+- User feedback should assess worldview impacts, not just task completion
+
+### Research Directions
+
+**Open Questions:**
+1. How do we measure narrative priming effects longitudinally?
+2. What interventions help users resist unwanted narrative influence?
+3. Can AI narrative systems enhance rather than replace human meaning-making?
+4. What governance frameworks are appropriate for AI storytelling?
+
+**Experimental Approaches:**
+- Longitudinal studies of belief formation with AI vs. human narratives
+- Comparative analysis of identity stability under different AI exposure levels
+- Intervention testing for transparency labels and media literacy
+- Ecological studies of real-world AI recommendation algorithm impacts
+
+### Practical Guidance for Agent Designers
+
+**If your agents generate narrative content:**
+
+✅ **DO:**
+- Disclose AI authorship clearly
+- Design for narrative diversity
+- Preserve user agency in interpretation
+- Optimize for meaning, not just engagement
+- Include "human perspective" alternatives
+
+❌ **DON'T:**
+- Hide algorithmic narrative generation
+- Create echo chambers through personalization
+- Replace human storytellers without consent
+- Optimize solely for click-through rates
+- Generate ideological content without safeguards
+
+### Related Resources
+
+- **Philosophical Foundations**: [narrative-priming-identity.md](narrative-priming-identity.md)
+- **Knowledge Base**: `~/devvyn-meta-project/knowledge-base/ai-philosophy/`
+- **Experimental Exploration**: `~/Documents/GitHub/Literate-Garden/experiments/palimpsest/`
+
+---
+
 ## 12. Conclusion: The Agent-Human Priming Feedback Loop
 
 ### 12.1 The Virtuous Cycle

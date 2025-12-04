@@ -131,6 +131,84 @@ TARGET: NURSE
 
 ---
 
+### 2.5 Narrative Priming
+
+**Definition:** Story-based priming where exposure to narratives influences beliefs, identity, and meaning-making frameworks over extended periods.
+
+**Neural Mechanism:**
+- Engages multiple brain networks simultaneously (language, social cognition, episodic memory)
+- Default mode network activation during narrative processing
+- Integration into autobiographical memory systems
+- Schema formation and modification
+
+**Characteristics:**
+- Operates at the level of worldview and identity construction
+- Long-term effects (weeks to years)
+- Cumulative through repeated exposure
+- Affects meta-cognitive frameworks (how we interpret all subsequent information)
+- Can be conscious or unconscious
+
+**AI-Specific Considerations:**
+- AI-generated narratives can be personalized at scale
+- Algorithmic curation creates cumulative narrative exposure
+- Hidden authorship increases influence (mistaken for human perspective)
+- Optimization for engagement can override authenticity
+
+**Distinction from Other Priming Types:**
+- **vs. Semantic**: Narrative priming affects entire belief systems, not just word associations
+- **vs. Conceptual**: Narrative priming shapes identity and values, not just concept accessibility
+- **vs. Behavioral**: Narrative priming changes the "why" (meaning), not just the "what" (action)
+
+**Evidence Base:**
+- **Strong**: Narrative transportation theory (Green & Brock, 2000+)
+- **Strong**: Identity-based narrative influence (McAdams, 2001+)
+- **Emerging**: AI narrative effects on belief formation (Harari, 2024+)
+- **Caution**: Long-term effects require longitudinal study
+
+**Time Scale:**
+```
+Narrative Priming: [================================] weeks to months to years
+```
+
+**Example Applications:**
+- News media framing influencing political beliefs
+- Social media narratives shaping identity
+- AI chatbots suggesting life goals
+- Recommendation algorithms creating worldviews
+
+**Ethical Considerations:**
+⚠️ **CRITICAL**: Narrative priming affects fundamental meaning-making
+
+**Required Safeguards:**
+1. Transparency in AI-generated narratives
+2. Preservation of narrative diversity
+3. User agency in identity construction
+4. Accountability for manipulative content
+
+**Prohibited:**
+- Hidden AI narrative generation
+- Identity manipulation through personalized stories
+- Echo chambers without disclosure
+- Optimization for engagement over flourishing
+
+**Research Needs:**
+- Longitudinal measurement methods
+- Intervention effectiveness studies
+- Cross-cultural validation
+- Regulatory framework development
+
+**Related Resources:**
+- **Comprehensive Analysis**: [narrative-priming-identity.md](narrative-priming-identity.md)
+- **Knowledge Base**: `~/devvyn-meta-project/knowledge-base/ai-philosophy/`
+- **Integration**: [human-vs-agent-priming.md](human-vs-agent-priming.md) Section 11.5
+
+**Key References:**
+- Green, M. C., & Brock, T. C. (2000). The role of transportation in the persuasiveness of public narratives. *Journal of Personality and Social Psychology*, 79(5), 701-721.
+- McAdams, D. P. (2001). The psychology of life stories. *Review of General Psychology*, 5(2), 100-122.
+- Harari, Y. N. (2024). *Nexus: A Brief History of Information Networks from the Stone Age to AI*. Random House.
+
+---
+
 ## 3. Neural Architecture
 
 ### 3.1 General Principles
@@ -154,14 +232,17 @@ TARGET: NURSE
 ```
 Perceptual Priming:  [======] milliseconds to seconds
 Semantic Priming:    [====]   seconds to minutes (traditionally)
-Repetition Priming:  [=========================] hours to months
 Conceptual Priming:  [==========] minutes to hours
+Repetition Priming:  [=========================] hours to months
+Narrative Priming:   [================================] weeks to years
 ```
 
 ### 4.2 Decay Functions
 - **Semantic:** Rapid decay, sensitive to interference
-- **Repetition:** Slow decay, interference-resistant
 - **Perceptual:** Moderate decay, modality-dependent
+- **Conceptual:** Moderate to slow decay, context-dependent
+- **Repetition:** Slow decay, interference-resistant
+- **Narrative:** Very slow decay, cumulative strengthening with repeated exposure, resistant to interference once integrated into identity
 
 ---
 
